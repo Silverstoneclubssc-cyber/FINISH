@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Track Specific Item"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtTrackProduct"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Target: Earring A"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtTrackPowerLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read Power: 25 dBm"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <SeekBar
+        android:id="@+id/trackPowerSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="29"
+        android:progress="24"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnToggleTrack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START TRACKING"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtTrackStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Ready"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#F0F0F0"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtTrackCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Items Found: 0 / 0"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/txtTrackDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnBackTrack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="BACK" />
+
+</LinearLayout>

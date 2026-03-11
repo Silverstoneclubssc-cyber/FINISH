@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txtSelectedProduct"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Target Product: None"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp" />
+
+    <!-- Power Control -->
+    <TextView
+        android:id="@+id/txtBatchPowerLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read Power: 1 dBm"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <SeekBar
+        android:id="@+id/batchPowerSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="29"
+        android:progress="0"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnToggleBatchScan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START ANALYSING"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtAnalysedEpc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analysed EPC: None"
+        android:textSize="18sp"
+        android:textColor="#FF0000"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="#F0F0F0"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnConfirmMapping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CONFIRM MAPPING"
+        android:enabled="false"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtBatchStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Ready"
+        android:textSize="14sp"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recently Mapped EPCs:"
+        android:textStyle="italic"
+        android:paddingBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/txtMappedList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnFinishBatch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="EXIT BATCH MODE" />
+
+</LinearLayout>

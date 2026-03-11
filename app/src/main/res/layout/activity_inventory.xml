@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bulk Inventory Mode"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/txtInventoryStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready to scan. Total Unique Tags: 0"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <!-- Power Control -->
+    <TextView
+        android:id="@+id/txtInventoryPowerLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read Power: 25 dBm"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <SeekBar
+        android:id="@+id/inventoryPowerSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="29"
+        android:progress="24"
+        android:padding="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="16dp">
+
+        <Button
+            android:id="@+id/btnToggleInventory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="START SCAN"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnClearInventory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CLEAR" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Breakdown:"
+        android:textStyle="bold"
+        android:paddingBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#F5F5F5"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/txtInventoryResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No items scanned yet."
+            android:textSize="16sp" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnExportCsv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="EXPORT CSV &amp; SHARE"
+        android:enabled="false" />
+
+    <Button
+        android:id="@+id/btnBackToMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BACK"
+        style="?android:attr/borderlessButtonStyle" />
+
+</LinearLayout>
